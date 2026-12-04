@@ -1,4 +1,4 @@
-use aoc_2026::read_input;
+use AdventofCode2026::read_input;
 
 const DAY: u8 = 0;
 
